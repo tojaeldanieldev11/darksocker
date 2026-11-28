@@ -504,6 +504,40 @@
       "ZacDevzV": false,
       "ZacDevzO": false,
       "OpenVPNConfig": ""
-        }
+    },
+    {
+      "Name": "Angola Social 🇧🇷 NOVO",
+      "Flag": "ao",
+      "MyServer": "Conecta SEM SALDO e SEM PRAZO!",
+      "TokenAuth": "Conecta SEM SALDO e SEM PRAZO!",
+      "ServerIP": "pausatotals.xyz",
+      "ServerPort": "80",
+      "SSLPort": "443",
+      "ProxyIP": "pausatotals.xyz",
+      "ProxyPort": "80",
+      "ServerUser": "好坌x爾ul友好",
+      "ServerPass": "好坌x爾ul友好",
+      "Payload": "GET /cdn-cgi/trace HTTP/1.1[crlf]Host: conta.unitel.ao[crlf][crlf]CF-RAY / HTTP/1.1[crlf]Host: [host][crlf]Upgrade: Websocket[crlf]Connection: Keep-Alive[crlf]User-Agent: [ua][crlf]Upgrade: websocket[crlf][crlf]",
+      "SNI": "Google-analystics.com",
+      "SlowChave": "",
+      "NameServer": "",
+      "SlowDns": "",
+      "v2rayJson": "",
+      "udpdown": "100",
+      "udpup": "100",
+      "udpserver": "",
+      "udpobfs": "",
+      "udpauth": "",
+      "udpbuffer": "8888",
+      "ZacDevzS": false,
+      "ZacDevzH": true,
+      "ZacDevzP": false,
+      "ZacDevzD": false,
+      "ZacDevzL": false,
+      "ZacDevzU": false,
+      "ZacDevzV": false,
+      "ZacDevzO": false,
+      "OpenVPNConfig": ""
+    }
   ]
 }
